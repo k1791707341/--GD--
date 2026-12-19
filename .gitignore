@@ -1,0 +1,15 @@
+# Keil 编译输出
+Objects/
+Listings/
+
+# 编译日志与临时文件
+*.log
+*.log.lock
+*.uvguix.*
+*.build_log.htm
+*.dep
+*.bak
+
+# 系统文件
+Thumbs.db
+desktop.ini
